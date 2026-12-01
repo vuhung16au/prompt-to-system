@@ -31,9 +31,9 @@
     "esbuild": true
   },
   "devDependencies": {
-    "glob": "^13.0.6",
+    "glob": "^15.0.0",
     "lighthouse": "^13.5.0",
-    "markdownlint-cli": "^0.41.0",
+    "markdownlint-cli": "^0.50.1",
     "node-html-parser": "^9.0.4",
     "pa11y": "^10.0.0",
     "puppeteer": "^22.0.0",
